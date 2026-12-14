@@ -1,6 +1,6 @@
 cask "serverhat" do
-  version "0.3.2"
-  sha256 "e3c87ba764b7ddfadf9caa586234bfd01198b8ccdba9f40e6b634507a0eaad55"
+  version "0.4.0"
+  sha256 "216b08723a5ed544080078fac1d64bb085ee1765ebb2a87bbad7b338d94f095f"
 
   url "https://github.com/getguruhat/serverhat-macos/releases/download/v#{version}/ServerHat-#{version}-Installer.dmg"
   name "ServerHat"
