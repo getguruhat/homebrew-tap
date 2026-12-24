@@ -5,7 +5,7 @@ cask "cliphat" do
   url "https://github.com/getguruhat/cliphat-macos/releases/download/v#{version}/ClipHat-#{version}-install.dmg"
   name "ClipHat"
   desc "Clipboard history manager"
-  homepage "https://github.com/getguruhat/cliphat-macos"
+  homepage "https://guruhat.com/apps/cliphat/"
 
   livecheck do
     url :url

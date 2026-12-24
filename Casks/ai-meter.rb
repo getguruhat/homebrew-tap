@@ -5,7 +5,7 @@ cask "ai-meter" do
   url "https://github.com/getguruhat/ai-meter/releases/download/v#{version}/AI-Meter-#{version}-Installer.dmg"
   name "AI Meter"
   desc "Menu bar meter for Claude Code and Codex usage limits"
-  homepage "https://github.com/getguruhat/ai-meter"
+  homepage "https://guruhat.com/apps/ai-meter/"
 
   livecheck do
     url :url

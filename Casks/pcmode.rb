@@ -5,7 +5,7 @@ cask "pcmode" do
   url "https://github.com/getguruhat/PCMode/releases/download/v#{version}/PCMode-Installer.dmg"
   name "PC Mode"
   desc "Windows-style keyboard shortcuts"
-  homepage "https://github.com/getguruhat/PCMode"
+  homepage "https://guruhat.com/apps/pcmode/"
 
   livecheck do
     url :url

@@ -5,7 +5,7 @@ cask "serverhat" do
   url "https://github.com/getguruhat/serverhat-macos/releases/download/v#{version}/ServerHat-#{version}-Installer.dmg"
   name "ServerHat"
   desc "Menu bar manager for local dev servers, with MCP for Claude Code and Codex"
-  homepage "https://github.com/getguruhat/serverhat-macos"
+  homepage "https://guruhat.com/apps/serverhat/"
 
   livecheck do
     url :url
