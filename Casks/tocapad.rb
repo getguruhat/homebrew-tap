@@ -1,6 +1,6 @@
 cask "tocapad" do
-  version "0.1.5"
-  sha256 "9906df3b32b1ca6b2d87dd96f54307169aefbb4c4d7b9e6a522ed4b76b4c2447"
+  version "0.1.6"
+  sha256 "f799e903ad5d58559729f6ba70f331930f0aec00ef479fc6503279dcf0b77c8e"
 
   url "https://github.com/getguruhat/tocapad-macos/releases/download/v#{version}/TocaPad-#{version}-Installer.dmg"
   name "TocaPad"
