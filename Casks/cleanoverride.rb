@@ -1,6 +1,6 @@
 cask "cleanoverride" do
-  version "0.2.0"
-  sha256 "ae681c0a44f99211ca05ba7694e8171d86b573ec38982a5877edf2f0c27d31b5"
+  version "0.3.0"
+  sha256 "bb0bd3c7e10c86c7938c1ea3325fe01d49e2458cb2c29daebe130ab792a000b7"
 
   url "https://github.com/getguruhat/CleanOverride/releases/download/v#{version}/CleanOverride-#{version}-Installer.dmg"
   name "CleanOverride"
@@ -32,6 +32,9 @@ cask "cleanoverride" do
 
     Start hiding with:  cleanoverride enable
     Restore with:       cleanoverride disable
+
+    To hide the menu bar icon, run "cleanoverride grant" and add CleanOverride under
+    System Settings > Privacy & Security > System & App Protection Override.
     Help: https://guruhat.com/apps/cleanoverride/
   EOS
 end
